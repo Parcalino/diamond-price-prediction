@@ -1,0 +1,22 @@
+{
+  "rows": 53920,
+  "train_rows": 43136,
+  "test_rows": 10784,
+  "metrics": [
+    {
+      "model": "Linear Regression",
+      "MAE": 726.2998562075919,
+      "RMSE": 1135.9437162763525,
+      "R2": 0.9195127194882514
+    },
+    {
+      "model": "Random Forest",
+      "MAE": 306.0845097712091,
+      "RMSE": 567.9104013223078,
+      "R2": 0.9798825341585404
+    }
+  ],
+  "selected": "Random Forest",
+  "price_min": 326.0,
+  "price_max": 18823.0
+}

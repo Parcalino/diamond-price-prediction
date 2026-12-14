@@ -10,3 +10,8 @@ Elmasın fiziksel ve kalite özelliklerinden fiyatını tahmin eden regresyon pr
 - Örnek proje: https://thecleverprogrammer.com/2021/01/20/diamond-price-prediction-with-machine-learning/
 
 Test kümesinde Random Forest: MAE $306.08, RMSE $567.91, R² 0.9799. Fiyatlar USD; demo eğitim amaçlıdır.
+
+
+## Streamlit app
+
+[Open the app](https://df43wvquiqo5fgvzgnryf8.streamlit.app/)
